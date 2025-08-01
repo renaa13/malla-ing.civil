@@ -1,0 +1,52 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffe0e9;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #fcbfd8;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#creditos {
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+#malla {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 1em;
+  justify-content: center;
+}
+
+.ramo {
+  border: 2px solid #c7768d;
+  border-radius: 8px;
+  padding: 10px;
+  width: 180px;
+  background-color: white;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.ramo:hover {
+  transform: scale(1.05);
+}
+
+.ramo.aprobado {
+  background-color: #e6ffec;
+  border-color: #5cb85c;
+}
+
+.ramo.bloqueado {
+  opacity: 0.5;
+  pointer-events: none;
+}
